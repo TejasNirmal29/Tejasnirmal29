@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Tejas Nirmal, full stack developer in Pune. Stack: React, Node.js, JWT and RBAC, PostgreSQL, Docker">
+  <picture>
+    <source media="(max-width: 1011px)" srcset="./assets/hero-mobile.svg">
+    <img src="./assets/hero.svg" width="100%" alt="Tejas Nirmal, full stack developer in Pune. Stack: React, Node.js, JWT and RBAC, PostgreSQL, Docker">
+  </picture>
 </p>
 
 <p align="center">
@@ -44,7 +47,10 @@ Also: Ant Design, WebSockets, JWT, RBAC, pgvector, Apache and Jira.
 
 ## Journey
 
-<img src="./assets/journey.svg" width="100%" alt="B.E. 2021 to 2025, EnLivenDX 2025, Riveda 2025 to 2026, Racca Infotech from April 2026">
+<picture>
+  <source media="(max-width: 1011px)" srcset="./assets/journey-mobile.svg">
+  <img src="./assets/journey.svg" width="100%" alt="B.E. 2021 to 2025, EnLivenDX 2025, Riveda 2025 to 2026, Racca Infotech from April 2026">
+</picture>
 
 ## Milestones
 
@@ -55,5 +61,8 @@ Also: Ant Design, WebSockets, JWT, RBAC, pgvector, Apache and Jira.
 ## GitHub activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=TejasNirmal29&hide_border=true&background=141B33&ring=FFB547&fire=FFB547&currStreakLabel=FFB547&sideNums=EAF0FF&currStreakNum=EAF0FF&sideLabels=9DACCF&dates=9DACCF" alt="GitHub streak">
+  <picture>
+    <source media="(max-width: 1011px)" srcset="https://streak-stats.demolab.com?user=TejasNirmal29&hide_border=true&background=141B33&ring=FFB547&fire=FFB547&currStreakLabel=FFB547&sideNums=EAF0FF&currStreakNum=EAF0FF&sideLabels=9DACCF&dates=9DACCF&card_width=300">
+    <img src="https://streak-stats.demolab.com?user=TejasNirmal29&hide_border=true&background=141B33&ring=FFB547&fire=FFB547&currStreakLabel=FFB547&sideNums=EAF0FF&currStreakNum=EAF0FF&sideLabels=9DACCF&dates=9DACCF" alt="GitHub streak">
+  </picture>
 </p>

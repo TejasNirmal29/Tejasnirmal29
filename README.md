@@ -17,7 +17,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tejas-nirmal-89862b291)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tejasnirmal252@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://tejasnirmal.dev)
 [![Profile Views](https://komarev.com/ghpvc/?username=tejasnirmal29&label=Profile+Views&color=00d9ff&style=for-the-badge)](https://github.com/tejasnirmal29)
 
 </div>
@@ -166,7 +165,6 @@ const tejas = {
 |----------|------|
 | 💼 LinkedIn | [tejas-nirmal-89862b291](https://www.linkedin.com/in/tejas-nirmal-89862b291) |
 | 🐙 GitHub | [tejasnirmal29](https://github.com/tejasnirmal29) |
-| 🌐 Portfolio | [tejasnirmal.dev](https://tejasnirmal.dev) |
 | 📧 Email | [tejasnirmal252@gmail.com](mailto:tejasnirmal252@gmail.com) |
 
 </div>
